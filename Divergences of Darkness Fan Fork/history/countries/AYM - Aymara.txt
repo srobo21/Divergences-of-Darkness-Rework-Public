@@ -40,7 +40,7 @@ pensions = no_pensions
 recruitment_reform = normal_recruitment
 police_reform = no_police
 
-ruling_party = AAA_reactionary_1
+ruling_party = INC_reactionary_1
 upper_house = {
 	fascist = 0
 	liberal = 16

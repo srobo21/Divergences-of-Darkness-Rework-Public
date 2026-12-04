@@ -6564,7 +6564,7 @@ country_event = {
 			consciousness = -5
 		}
 		prestige = 10
-		set_country_flag = great_experiment_fascism
+		set_country_flag = great_experiment_fascist
 		set_global_flag = the_great_experiment_fascist
 	}
 }

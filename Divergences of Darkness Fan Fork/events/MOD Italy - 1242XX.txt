@@ -789,7 +789,7 @@ country_event = { #Void in Corsica
 	id = 1242309
 	title = "GEN10.T"
 	desc = "GEN10.D"
-	picture = "italian_in_hills"
+	picture = "italians_in_hills"
 	
 	trigger = { 
 	tag = GEN
@@ -815,7 +815,7 @@ country_event = { #CRS choice : clans and liberalism
 	id = 1242310 
 	title = "GEN11.T"
 	desc = "GEN11.D"
-	picture = "italian_in_hills"
+	picture = "italians_in_hills"
 	
 	is_triggered_only = yes
 	
@@ -901,7 +901,7 @@ country_event = { #Tus inherits Corsica!
 	id = 1242311
 	title = "GEN12.T"
 	desc = "GEN12.D"
-	picture = "italian_in_hills"
+	picture = "italians_in_hills"
 	
 	is_triggered_only = yes
 	
@@ -918,7 +918,7 @@ country_event = { #Genoa has lost Corsica, what now ?
 	id = 1242312
 	title = "GEN13.T"
 	desc = "GEN13.D"
-	picture = "italian_in_hills"
+	picture = "italians_in_hills"
 	
 	is_triggered_only = yes
 	
@@ -956,7 +956,7 @@ country_event = { #Genoa attacks us!
 	id = 1242313
 	title = "GEN14.T"
 	desc = "GEN14.D"
-	picture = "italian_in_hills"
+	picture = "italians_in_hills"
 	
 	is_triggered_only = yes
 	
@@ -969,7 +969,7 @@ country_event = { #Declaration of independence
 	id = 1242314
 	title = "GEN15.T"
 	desc = "GEN15.D"
-	picture = "italian_in_hills"
+	picture = "italians_in_hills"
 	
 	major = yes 
 	
@@ -1097,7 +1097,7 @@ country_event = { #The Incident of Ponte Novu
 	id = 1242318
 	title = "GEN19.T"
 	desc = "GEN19.D"
-	picture = "italian_in_hills"
+	picture = "italians_in_hills"
 	
 	trigger = { 
 	tag = GEN 
@@ -1189,7 +1189,7 @@ country_event = { #The Bank has led to Corsica seceding !
 	id = 1242320
 	title = "GEN21.T"
 	desc = "GEN21.D"
-	picture = "italian_in_hills"
+	picture = "italians_in_hills"
 	
 	is_triggered_only = yes
 	
@@ -1227,7 +1227,7 @@ country_event = { #Declaration of independence
 	id = 1242321
 	title = "GEN22.T"
 	desc = "GEN22.D"
-	picture = "italian_in_hills"
+	picture = "italians_in_hills"
 	
 	major = yes 
 	
@@ -1294,7 +1294,7 @@ country_event = { #Genoa has lost Corsica, what now ?
 	id = 1242322
 	title = "GEN23.T"
 	desc = "GEN23.D"
-	picture = "italian_in_hills"
+	picture = "italians_in_hills"
 	
 	is_triggered_only = yes
 	
@@ -1393,7 +1393,7 @@ country_event = { #We'll ask Aragon then
 	is_triggered_only = yes
 
 	option = { 
-	name = "GEN26"
+	name = "GEN26.A"
 	ARA = { country_event = 1242326 } 
 	}
 }
@@ -1460,7 +1460,7 @@ country_event = { #The Bank of Saint Georges it is ...
 	is_triggered_only = yes
 
 	option = { 
-	name = "GEN28"
+	name = "GEN28.A"
 	money = 100000
 	set_country_flag = good_idea_giving_CRS_to_a_bank
 	}
@@ -1514,7 +1514,7 @@ country_event = { #Corsican brigandage
 	id = 1242329
 	title = "GEN30.T"
 	desc = "GEN30.D"
-	picture = "italian_in_hills"
+	picture = "italians_in_hills"
 	
 	trigger = { 
 	OR = { tag = SAR tag = PRV tag = ARA } 
@@ -1682,7 +1682,7 @@ country_event = { #Nevermind
 	is_triggered_only = yes
 
 	option = { 
-	name = "GEN35"
+	name = "GEN35.A"
 	}
 }
 

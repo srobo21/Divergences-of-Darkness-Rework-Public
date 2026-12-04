@@ -5671,7 +5671,7 @@ country_event = {
 					   region = DNG_158	#Zhongrong
 					   region = DNG_84	#Sanbao
 					   region = DNG_222	#Yingzhou
-					   region = NA_39	#Xingtian
+					   region = NA_3374	#Xingtian
 					   region = NA_28	#Hexu
 					}
 				}
@@ -5702,7 +5702,7 @@ country_event = {
 			militancy = 4
 			consciousness = 4
 		}
-		DNG_4 = { add_core = KKN }
+		DNG_14 = { add_core = KKN }
 		set_country_flag = JAP_arcadian_overextension
 		ai_chance = {
 			factor = 10
@@ -5751,7 +5751,7 @@ country_event = {
 					   region = DNG_158	#Zhongrong
 					   region = DNG_84	#Sanbao
 					   region = DNG_222	#Yingzhou
-					   region = NA_39	#Xingtian
+					   region = NA_3374	#Xingtian
 					   region = NA_28	#Hexu
 					}
 				}
@@ -5835,7 +5835,7 @@ country_event = {
 					   region = DNG_158	#Zhongrong
 					   region = DNG_84	#Sanbao
 					   region = DNG_222	#Yingzhou
-					   region = NA_39	#Xingtian
+					   region = NA_3374	#Xingtian
 					   region = NA_28	#Hexu
 					}
 				}
@@ -5970,7 +5970,7 @@ country_event = {
 					   region = DNG_158	#Zhongrong
 					   region = DNG_84	#Sanbao
 					   region = DNG_222	#Yingzhou
-					   region = NA_39	#Xingtian
+					   region = NA_3374	#Xingtian
 					   region = NA_28	#Hexu
 					}
 				}
@@ -6004,7 +6004,7 @@ country_event = {
 					   region = DNG_158	#Zhongrong
 					   region = DNG_84	#Sanbao
 					   region = DNG_222	#Yingzhou
-					   region = NA_39	#Xingtian
+					   region = NA_3374	#Xingtian
 					   region = NA_28	#Hexu
 
 					}
@@ -6031,7 +6031,7 @@ country_event = {
 	option = {
 		name = "JPC6.B"#I have learned absolutely nothing
 		set_country_flag = JAP_never_learns
-		DNG_4 = { remove_core = KKN }
+		DNG_14 = { remove_core = KKN }
 		prestige = 10 
 		ai_chance = {
 			factor = 10
@@ -6077,7 +6077,7 @@ country_event = {
 					   region = DNG_158	#Zhongrong
 					   region = DNG_84	#Sanbao
 					   region = DNG_222	#Yingzhou
-					   region = NA_39	#Xingtian
+					   region = NA_3374	#Xingtian
 					   region = NA_28	#Hexu
 					}
 				}
@@ -6094,7 +6094,7 @@ country_event = {
 		}
 		any_owned = { 
 			limit = {
-				region = DNG_4#Xiazhou
+				region = DNG_14 #Xiazhou
 			}
 			secede_province = KKN
 		}

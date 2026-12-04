@@ -46,7 +46,7 @@ pensions = no_pensions
 recruitment_reform = peasant_levys
 police_reform = no_police
 
-ruling_party = HOG_conservative_1
+ruling_party = SHU_conservative_1
 upper_house = {
 	fascist = 0
 	liberal = 10

@@ -742,7 +742,7 @@ province_event = {
 
     id = 1145
     title = "EVTNAME1145"
-    desc = "EVTDESC1144"
+    desc = "EVTDESC1145"
     picture = ""
 
     trigger = {

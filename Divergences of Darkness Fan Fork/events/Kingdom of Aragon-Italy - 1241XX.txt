@@ -2506,7 +2506,7 @@ country_event = {
 	id = 124138
 	title = "LATIN33.T" 
 	desc = "LATIN33.D" 
-	picture = "italian_in_hills"
+	picture = "italians_in_hills"
 		
 	is_triggered_only = yes
 	

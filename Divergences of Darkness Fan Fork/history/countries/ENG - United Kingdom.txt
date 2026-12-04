@@ -70,7 +70,7 @@ basic_chemistry = 1
 consciousness = 3
 nonstate_consciousness = 1
 
-ruling_party = AAA_liberal_4
+ruling_party = ENG_liberal_2
 last_election = 1835.2.6
 upper_house = {
 	fascist = 0

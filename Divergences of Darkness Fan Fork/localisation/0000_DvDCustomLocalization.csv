@@ -1026,7 +1026,7 @@ SAFN13.A;Glory to the Northlanders!;;;;;;;;;;;;;x
 SAFN14.T;The Xhosa Conquest of $YEAR$;;;;;;;;;;;;;x
 SAFN14.D;To the Southeast of Leeuwin lie the Xhosa lands. The Xhosa, an ethnic group indigenous to the Eastern Cape, have inhabited these lands for hundreds of years. It is our utmost priority to expand into these lands, before the Burgundians or the Northlanders decide to intrude first! Therefore, our brilliant military strategists, under the wise supervision of Aloysius, have devised a plan to completely dominate the Eastern Cape and establish control of the region. This would open up later opportunities of expansion, as well as giving us a direct border to the dangerous and fierce Zulu lands! We should not underestimate the Xhosa, but were we to achieve victory, the Eastern Cape would become an integral part of our realm.;;;;;;;;;;;;;x
 SAFN13.A;The Eastern Cape will be ours!;;;;;;;;;;;;;x
-SAFN15;T;Zulu Conquest of Basotholand;;;;;;;;;;;;;x
+SAFN15.T;Zulu Conquest of Basotholand;;;;;;;;;;;;;x
 SAFN15.D;Every day, the European settlers take more and more land around us. Fearing our eventual downfall, our great and wise Inkosi, has decided that an expansion of the realm is necessary if we are to prevail against the European invaders. Therefore, our eyes look westwards, towards Basotholand, we rally the Impis, and the drums of war resonate through the land once more.;;;;;;;;;;;;;x
 SAFN15.A;Usuthu! Usuthu!;;;;;;;;;;;;;x
 SAFN16.T;Expansion towards Basotholand;;;;;;;;;;;;;x
@@ -1165,7 +1165,7 @@ SAFN55.A;Batavia Breathes!;;;;;;;;;;;;;x
 SAFN56.T;Our Fate;;;;;;;;;;;;;x
 SAFN56.D;Vryland, having maintained its independence due to sheer luck at this point, found itself the target of Burgundian ambitions. With the Geuzen out of the way, very little stood between them and absolute domination over the Cape. Opposing Burgundian rule would be practically a death sentence, since we stand in no position to possibly defeat them in an armed conflict...;;;;;;;;;;;;;x
 SAFN56.A;Bend to the Burgundians;;;;;;;;;;;;;x
-SAFN56:B;We shall defend our lands, even if it means certain death!;;;;;;;;;;;;;x
+SAFN56.B;We shall defend our lands, even if it means certain death!;;;;;;;;;;;;;x
 SAFN57.T;The Autonomous Duchy;;;;;;;;;;;;;x
 SAFN57.D;The Duchy of the Cape has asked to be governed as an autonomous dominion within the empire. Given the conflictive nature of the region, we have various ways on how to proceed about doing this. We could follow through with the petition and set up an autonomous dominion operating out of the Cape, and including our Geuzen holdings in the region, or instead, should we find that the region isn't worth of being autonomous, we can always maintain direct control. However, this surely wouldn't be a popular decision within the populace of the colony.;;;;;;;;;;;;;x
 SAFN57.A;Set up a dominion with the Geuzen territories included.;;;;;;;;;;;;x
@@ -6282,7 +6282,7 @@ ZHO13.A;Civilization triumphs over barbarism once again.;;;;;;;;;;;;;x,,,,,,,,
 ZHO14.T;Scandinavia Demands Weizhou!;;;;;;;;;;;;;x,,,,,,,,
 ZHO14.D;Scandinavia has coveted our lands ever since they first established their Vargø colony. We have done our best to keep them at arm’s reach by confining their merchants to the city of Weizhou, but their recent aggressive expansion into the lands held by the southern rebels has only worsened their greed. Now the Scandinavian ambassador has come before us with a ridiculous story that several Scandinavian businessmen have lost “almost all” of their recent shipments into Weizhou, and they blame the corruption of our officials for this. In all likelihood these men were engaged in black market business elsewhere in Mianjin and are now trying to write off their sales. The truly shocking part was that Scandinavia sees this as evidence that Weizhou must be leased to them in order to supervise the city’s trade! As Weizhou is our main business center, this would sign our nation’s whole economy into Nordic hands, placing our independence in doubt.;;;;;;;;;;;;;x,,,,,,,,
 ZHO14.A;Absolutely not! We shall defend our freedom to the death!;;;;;;;;;;;;x,,,,,,,,
-ZHO14.A;War would be futile…;;;;;;;;;;;;;x,,,,,,,,
+ZHO14.B;War would be futile…;;;;;;;;;;;;;x,,,,,,,,
 ZHO15.T;Mianjin has Refused!;;;;;;;;;;;;;x,,,,,,,,
 ZHO15.D;The Mianjinese were unreasonable and refused to even entertain the possibility of granting our request. They have accused us of subterfuge and stated in no uncertain terms that Scandinavian merchants will no longer be allowed within their territory. This is of course completely unacceptable and a declaration of war upon Mianjin has already been voted through the Landsting.;;;;;;;;;;;;;x,,,,,,,,
 ZHO15.A;No one provokes us with impunity!;;;;;;;;;;;;;x,,,,,,,,
@@ -6766,7 +6766,7 @@ the_coal_rush_GAN_desc;The Eastern Mountains of Zhourao are home to some of the 
 GAN_rename_Westralia_title;Rename West Zhourao;;;;;;;;;;;;x,,,,,,,,
 GAN_rename_Westralia_desc;We have acquired lands colonized by the Westerners to which we must restore proper Chinese names;;;;;;;;;;;;x,,,,,,,,
 SCA_rename_Vargo_title;Rename Vargholm;;;;;;;;;;;;x,,,,,,,,
-SCA_rename_Varg_desc;We have reacquired the island of Vargholm and must now restore proper names to the cities;;;;;;;;;;;;x,,,,,,,,
+SCA_rename_Vargo_desc;We have reacquired the island of Vargholm and must now restore proper names to the cities;;;;;;;;;;;;x,,,,,,,,
 BRG_rename_Vargo_title;Rename Vargholm;;;;;;;;;;;;x,,,,,,,,
 BRG_rename_Vargo_desc;The southernmost island of Zhourao is now in our hands and we must rename the cities to proper names.;;;;;;;;;;;;x,,,,,,,,
 sunni_desobeissance_MJN;Sunni Disobedience;;;;;;;;;;;;;

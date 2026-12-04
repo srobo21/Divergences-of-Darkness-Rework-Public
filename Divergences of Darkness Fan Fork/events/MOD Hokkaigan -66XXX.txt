@@ -281,7 +281,6 @@ country_event = {
 			}
 			secede_province = KKN 
 		}
-		KKN = { country_event = 66011 } 
 	}
 }
 
@@ -886,7 +885,7 @@ country_event = {
 	id = 660230
 	title = "KKN230.T"
 	desc = "KKN230.D" 
-	picture = "qinggiu"
+	picture = "qingqiu"
 	
     is_triggered_only = yes
 	
@@ -1032,7 +1031,7 @@ country_event = {
 	id = 66027
 	title = "KKN27.T"
 	desc = "KKN27.D" 
-	picture = "qinggiu"
+	picture = "qingqiu"
 	
 	fire_only_once = yes 
 	is_triggered_only = yes
@@ -3671,7 +3670,7 @@ country_event = {
 	id = 66075
 	title = "KKN75.T"
 	desc = "KKN75.D" 
-	picture = "qinggiu"
+	picture = "qingqiu"
 	
 	is_triggered_only = yes
 	

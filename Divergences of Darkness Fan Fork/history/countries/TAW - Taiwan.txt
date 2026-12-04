@@ -38,7 +38,7 @@ child_labor = child_labor_restricted
 border_policy = open_borders
 school_reforms = no_schools
 
-ruling_party = TAW_conservative
+ruling_party = GENCHI_conservative
 upper_house = {
 	fascist = 0
 	liberal = 5

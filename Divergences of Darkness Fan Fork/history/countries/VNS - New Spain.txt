@@ -42,7 +42,7 @@ pensions = no_pensions
 recruitment_reform = normal_recruitment
 police_reform = no_police
 
-ruling_party = AAA_liberal_2
+ruling_party = SPA_liberal_1
 last_election = 1835.1.28
 upper_house = {
 	fascist = 0

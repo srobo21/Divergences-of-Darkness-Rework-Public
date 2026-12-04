@@ -1893,13 +1893,13 @@ country_event = {
 		}
 	    random_owned = {
 		   limit = {
-		      owner = { NOT = { has_global_flag = SWA_neutral } }
+		      owner = { NOT = { has_country_flag = SWA_neutral } }
 		   }
 		   owner = { country_event = 270032 }
 		}
 	    random_owned = {
 		   limit = {
-		      owner = { has_global_flag = SWA_neutral }
+		      owner = { has_country_flag = SWA_neutral }
 		   }
 		   owner = { country_event = 270033 }
 		}

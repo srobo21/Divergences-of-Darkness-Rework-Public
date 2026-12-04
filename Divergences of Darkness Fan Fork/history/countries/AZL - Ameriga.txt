@@ -40,7 +40,7 @@ recruitment_reform = normal_recruitment
 police_reform = no_police
 
 
-ruling_party = AAA_conservative_5
+ruling_party = AZL_conservative_1
 upper_house = {
 	fascist = 0
 	liberal = 35

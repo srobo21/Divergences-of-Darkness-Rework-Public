@@ -1637,7 +1637,7 @@
 	soldiers = { 
 		culture = polish
 		religion = catholic
-		size = 874.
+		size = 874
 	}
 
 	farmers = { 

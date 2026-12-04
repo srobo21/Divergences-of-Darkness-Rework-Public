@@ -39,7 +39,7 @@ child_labor = child_labor_legal
 border_policy = open_borders
 school_reforms = no_schools
 
-ruling_party = XHO_conservative
+ruling_party = AAA_conservative_1
 upper_house = {
 	fascist = 0
 	liberal = 15

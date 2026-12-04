@@ -135,7 +135,7 @@ country_event = {
 ##### KOO WINS #######
 
 country_event = { 
-	id = 335003
+	id = 335030
 	title = "Koo Wins"
 	desc = "Lame" 
 	picture = "hawaii"

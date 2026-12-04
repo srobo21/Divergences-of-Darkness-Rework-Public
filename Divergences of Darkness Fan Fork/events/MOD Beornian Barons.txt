@@ -1147,7 +1147,7 @@ country_event = {
 	id = 7755224 #Saltvick's Method
 	title = "NAN25.T"
 	desc = "NAN25.D" 
-	picture = "water_mill" 
+	picture = "water_mills" 
 	
 	trigger = { 
 	tag = NAN 

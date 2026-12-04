@@ -4309,7 +4309,6 @@ country_event = {
                 OR = { 
                     is_core = LOT
                     region = LOT_3 
-                    region = LOT_2358
                     region = LOT_6
                     region = SA_4
                     region = SA_5
@@ -10995,7 +10994,8 @@ country_event = {
             name = "AND282.A" 
             SA_4 = { secede_province = AVA }
             LOT_3 = { secede_province = AVA }
-            LOT_2358 = { secede_province = AVA }
+            2356 = { secede_province = AVA }
+            2358 = { secede_province = AVA }
             create_vassal = AVA
             create_alliance = AVA
         AVA = {
@@ -11854,7 +11854,7 @@ country_event = {
 	id = 67198 #$FROM proposes to buy the Galapagos
 	title = "AND298.T"
 	desc = "AND298.D"
-	picture = "tortoises"
+	picture = "giant_tortoises"
 	
 	is_triggered_only = yes 
 	
@@ -11904,7 +11904,7 @@ country_event = {
 	id = 67199 #We got the islands!
 	title = "AND299.T"
 	desc = "AND299.D"
-	picture = "tortoises"
+	picture = "giant_tortoises"
 	
 	is_triggered_only = yes 
 	
@@ -11922,7 +11922,7 @@ country_event = {
 	id = 67200 #$FROM has refused!
 	title = "AND300.T"
 	desc = "AND300.D"
-	picture = "tortoises"
+	picture = "giant_tortoises"
 	
 	is_triggered_only = yes 
 	

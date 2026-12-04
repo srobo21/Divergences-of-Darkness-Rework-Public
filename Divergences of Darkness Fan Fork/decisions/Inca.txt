@@ -643,7 +643,6 @@ political_decisions = {
 		effect = {
 			badboy = 5
 			LOT_6 = { add_core = INC }
-			LOT_2358 = { add_core = INC }
 			LOT_3 = { add_core = INC }
 			SA_4 = { add_core = INC }
 			set_country_flag = llaparana		
@@ -669,7 +668,6 @@ political_decisions = {
 		effect = {
 			badboy = 10
 			LOT_6 = { add_core = INC }
-			LOT_2358 = { add_core = INC }
 			LOT_3 = { add_core = INC }
 			SA_4 = { add_core = INC }
 			set_country_flag = llaparana

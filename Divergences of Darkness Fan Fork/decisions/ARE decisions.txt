@@ -356,7 +356,8 @@ jesuit_Guarani = {
 			religion = catholic
 		}
 		LOT_3 = { add_province_modifier = { name = "ARE_jesuit" duration = -1 } }
-		LOT_2358 = { add_province_modifier = { name = "ARE_jesuit" duration = -1 } }
+		2356 = { add_province_modifier = { name = "ARE_jesuit" duration = -1 } }
+		2358 = { add_province_modifier = { name = "ARE_jesuit" duration = -1 } }
 		SA_4 = { add_province_modifier = { name = "ARE_jesuit" duration = -1 } }
 		SA_4 = { add_province_modifier = { name = "government_sanitarium" duration = 2200 } }
 	}
@@ -510,13 +511,16 @@ picture = NAN_colony
 	}
 	
 	effect = {
-		LOT_2358 = { secede_province = RAP }
+		2356 = { secede_province = RAP }
+		2358 = { secede_province = RAP }
 		SA_4 = { secede_province = RAP }
 		LOT_3 = { secede_province = RAP }
-		LOT_2358 = { secede_province = THIS }
+		2356 = { secede_province = THIS }
+		2358 = { secede_province = THIS }
 		SA_4 = { secede_province = THIS }
 		LOT_3 = { secede_province = THIS }
-		LOT_2358 = { add_province_modifier = { name = "colonial_recruitment" duration = 2200 } }
+		2356 = { add_province_modifier = { name = "colonial_recruitment" duration = 2200 } }
+		2358 = { add_province_modifier = { name = "colonial_recruitment" duration = 2200 } }
 		2340 = { change_province_name = "Corrientes del Plata" }
 		2340 = { trade_goods = tobacco }
 		set_country_flag = ripguarani

@@ -1945,7 +1945,7 @@ country_event = {
 
 #Disrepair - Naval Bases
 province_event = {
-	id = 22590
+	id = 225900
 	title = "EVTNAME22590"
 	desc = "EVTDESC22590"
 
@@ -1987,7 +1987,7 @@ province_event = {
 
 #Disrepair - Railways
 province_event = {
-	id = 22591
+	id = 225901
 	title = "EVTNAME22591"
 	desc = "EVTDESC22591"
 
@@ -2181,8 +2181,10 @@ country_event = {
 			}
 			modifier = {
 				factor = 1.1
-				nationalvalue = nv_order
-				nationalvalue = nv_productivity
+				OR = {
+					nationalvalue = nv_order
+					nationalvalue = nv_productivity
+				}
 			}
 			modifier = {
 				factor = 1.2
@@ -2222,8 +2224,10 @@ country_event = {
 			}
 			modifier = {
 				factor = 1.2
-				nationalvalue = nv_liberty
-				nationalvalue = nv_freedom
+				OR = {
+					nationalvalue = nv_liberty
+					nationalvalue = nv_freedom
+				}
 			}
 			modifier = {
 				factor = 2
@@ -2397,8 +2401,10 @@ country_event = {
 			factor = 30
 			modifier = {
 				factor = 1.1
-				nationalvalue = nv_order
-				nationalvalue = nv_productivity 
+				OR = {
+					nationalvalue = nv_order
+					nationalvalue = nv_productivity
+				}
 			}
 			modifier = {
 				factor = 1.1
@@ -2459,8 +2465,10 @@ country_event = {
 			}
 			modifier = {
 				factor = 1.2
-				nationalvalue = nv_liberty
-				nationalvalue = nv_freedom
+				OR = {
+					nationalvalue = nv_liberty
+					nationalvalue = nv_freedom
+				}
 			}
 			modifier = {
 				factor = 2
@@ -2540,8 +2548,10 @@ country_event = {
 			}
 			modifier = {
 				factor = 1.2
-				nationalvalue = nv_liberty
-				nationalvalue = nv_freedom
+				OR = {
+					nationalvalue = nv_liberty
+					nationalvalue = nv_freedom
+				}
 			}
 			modifier = {
 				factor = 1.3
@@ -2605,8 +2615,10 @@ country_event = {
 			}
 			modifier = {
 				factor = 1.2
-				nationalvalue = nv_liberty
-				nationalvalue = nv_freedom
+				OR = {
+					nationalvalue = nv_liberty
+					nationalvalue = nv_freedom
+				}
 			}
 			modifier = {
 				factor = 1.1
@@ -2695,8 +2707,10 @@ country_event = {
 			}
 			modifier = {
 				factor = 1.1
-				nationalvalue = nv_order
-				nationalvalue = nv_productivity 
+				OR = {
+					nationalvalue = nv_order
+					nationalvalue = nv_productivity
+				}
 			}
 			modifier = {
 				factor = 1.2
@@ -2740,8 +2754,10 @@ country_event = {
 			factor = 20
 			modifier = {
 				factor = 1.1
-				nationalvalue = nv_liberty
-				nationalvalue = nv_freedom
+				OR = {
+					nationalvalue = nv_liberty
+					nationalvalue = nv_freedom
+				}
 			}
 			modifier = {
 				factor = 1.1
@@ -2765,8 +2781,10 @@ country_event = {
 			}
 			modifier = {
 				factor = 1.2
-				nationalvalue = nv_liberty
-				nationalvalue = nv_freedom
+				OR = {
+					nationalvalue = nv_liberty
+					nationalvalue = nv_freedom
+				}
 			}
 			modifier = {
 				factor = 1.3
@@ -2830,8 +2848,10 @@ country_event = {
 			}
 			modifier = {
 				factor = 1.2
-				nationalvalue = nv_liberty
-				nationalvalue = nv_freedom
+				OR = {
+					nationalvalue = nv_liberty
+					nationalvalue = nv_freedom
+				}
 			}
 			modifier = {
 				factor = 1.1
@@ -2927,8 +2947,10 @@ country_event = {
 			}
 			modifier = {
 				factor = 1.1
-				nationalvalue = nv_order
-				nationalvalue = nv_productivity 
+				OR = {
+					nationalvalue = nv_order
+					nationalvalue = nv_productivity
+				}
 			}
 			modifier = {
 				factor = 1.2

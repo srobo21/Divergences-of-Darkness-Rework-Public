@@ -931,7 +931,7 @@ country_event = {
 	id = 191990
 	title = "SCALAT13.T"
 	desc = "SCALAT13.D"
-	picture = "adminstration"
+	picture = "administration"
 	
 	fire_only_once = yes
 	
@@ -986,7 +986,7 @@ country_event = {
 	id = 191991
 	title = "SCALAT14.T"
 	desc = "SCALAT14.D"
-	picture = "adminstration"
+	picture = "administration"
 	
 	fire_only_once = yes
 	major = yes
@@ -1308,7 +1308,7 @@ country_event = {
 	id = 191998
 	title = "SCALAT21.T"
 	desc = "SCALAT21.D"
-	picture = "adminstration"
+	picture = "administration"
 	
 	fire_only_once = yes
 	
@@ -1387,7 +1387,7 @@ country_event = {
 	id = 191999
 	title = "SCALAT22.T"
 	desc = "SCALAT22.D"
-	picture = "adminstration"
+	picture = "administration"
 	
 	fire_only_once = yes
 	

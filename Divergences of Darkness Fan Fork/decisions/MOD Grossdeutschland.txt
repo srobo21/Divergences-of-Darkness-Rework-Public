@@ -166,7 +166,7 @@ political_decisions = {
 	   OR = { tag = SGF tag = GCF tag = GER }
 	   NOT = { accepted_culture = swabian }
 	   any_owned_province = { is_core = BAD }
-	   NOT = { has_country_flag = swabian_acc }
+	   NOT = { has_country_flag = swabia_acc }
 	}
 	
 	allow = { 

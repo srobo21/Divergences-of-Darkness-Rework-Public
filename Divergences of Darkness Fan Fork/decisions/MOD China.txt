@@ -1670,7 +1670,7 @@ political_decisions = {
 				owner = { economic_reform = yes_education_reform }
 			}
 			random_owned = {
-				limit = { owner = { civilized = no NOT = { taxation_reform = yes_finance_reform } } }
+				limit = { owner = { civilized = no NOT = { taxation_reform = tax_farmers } } }
 				owner = { economic_reform = tax_farmers }
 			}
 			random_owned = {
@@ -1764,7 +1764,7 @@ political_decisions = {
 				owner = { economic_reform = yes_education_reform }
 			}
 			random_owned = {
-				limit = { owner = { civilized = no NOT = { taxation_reform = yes_finance_reform } } }
+				limit = { owner = { civilized = no NOT = { taxation_reform = tax_farmers } } }
 				owner = { economic_reform = tax_farmers }
 			}
 			random_owned = {
@@ -1858,7 +1858,7 @@ political_decisions = {
 				owner = { economic_reform = yes_education_reform }
 			}
 			random_owned = {
-				limit = { owner = { civilized = no NOT = { taxation_reform = yes_finance_reform } } }
+				limit = { owner = { civilized = no NOT = { taxation_reform = tax_farmers } } }
 				owner = { economic_reform = tax_farmers }
 			}
 			random_owned = {

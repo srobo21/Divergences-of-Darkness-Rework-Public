@@ -7484,6 +7484,7 @@ country_event = {
 	desc = "Its time for Jesus" 
 	#picture = "victory_PLA"
 	
+	is_triggered_only = yes
 	fire_only_once = yes 
 	
 	option = { 

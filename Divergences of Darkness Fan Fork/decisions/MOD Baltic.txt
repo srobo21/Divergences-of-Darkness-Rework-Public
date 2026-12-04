@@ -2141,7 +2141,7 @@ political_decisions = {
 			   has_country_flag = lublin_new
 			   has_country_flag = commonback
 			} 
-			NOT = { has_country_flag = stainslaw_timelimit }
+			NOT = { has_country_flag = stanislaw_timelimit }
 			NOT = { has_country_flag = treaty_hadiach }
 		}
 

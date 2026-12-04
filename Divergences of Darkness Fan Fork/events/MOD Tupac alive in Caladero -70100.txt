@@ -2751,7 +2751,7 @@ country_event = { #New-Mercians move into Beornia again, bye..
 	id = 88688
 	title = "AREM29.T"
 	desc = "AREM29.D"
-	picture = "Beornian_exodus"
+	picture = "beornian exodus"
 	mean_time_to_happen = { days = 80 }
 	
 	is_triggered_only = yes
@@ -2900,7 +2900,7 @@ country_event = {
 	id = 88690 #Chiri under the Theocrat Mercians
 	title = "AREM31.T"
 	desc = "AREM32.D"
-	picture = "Beornian_exodus"
+	picture = "beornian exodus"
 	
 	is_triggered_only = yes
 	fire_only_once = yes

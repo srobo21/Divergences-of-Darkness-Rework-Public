@@ -36,7 +36,7 @@ recruitment_reform = peasant_levys
 police_reform = no_police 
 
 
-ruling_party = TSW_conservative
+ruling_party = AAA_conservative_1
 upper_house = {
 	fascist = 0
 	liberal = 15

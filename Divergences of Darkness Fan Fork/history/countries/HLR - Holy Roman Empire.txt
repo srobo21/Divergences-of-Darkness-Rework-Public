@@ -41,7 +41,7 @@ recruitment_reform = peasant_levys
 police_reform = no_police
 
 
-ruling_party = AAA_conservative_3
+ruling_party = HLR_conservative_1
 last_election = 1834.1.1
 upper_house = {
 	fascist = 0

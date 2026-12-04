@@ -8,7 +8,7 @@ literacy = 0.59
 civilized = yes
 prestige = 10
 
-ruling_party = AAA_conservative_3
+ruling_party = VIN_conservative_1
 upper_house = {
 	fascist = 0
 	liberal = 35

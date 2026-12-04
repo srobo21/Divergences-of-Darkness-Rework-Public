@@ -38,7 +38,7 @@ pensions = good_pensions
 recruitment_reform = peasant_levys
 police_reform = no_police
 
-ruling_party = AAA_liberal_3
+ruling_party = SGF_liberal_1
 upper_house = {
 	fascist = 0
 	liberal = 55

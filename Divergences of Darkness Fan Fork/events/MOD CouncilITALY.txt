@@ -1728,7 +1728,7 @@ country_event = {
 	is_triggered_only = yes
 	
 	option = { 
-	name = "IIT48.A"
+	name = "ITT48.A"
 	prestige = -10 
 	relation = { who = FROM value = -50 }
 	}
@@ -1892,7 +1892,7 @@ country_event = {
 	id = 1242054
 	title = "ITT54.T" #Ancona has fallen to revolutionaries
 	desc = "ITT54.D" 
-	picture = "italian_in_hills"
+	picture = "italians_in_hills"
 	
 	is_triggered_only = yes 
 	
@@ -1907,7 +1907,7 @@ country_event = {
 	id = 1242055
 	title = "ITT55.T" #Spoleto has fallen to revolutionaries ???
 	desc = "ITT55.D" 
-	picture = "italian_in_hills"
+	picture = "italians_in_hills"
 	
 	is_triggered_only = yes 
 	
@@ -1936,7 +1936,7 @@ country_event = {
 	id = 1242056
 	title = "ITT56.T" #The Pope barricaded and called for Aragon, we must prepare for war
 	desc = "ITT56.D" 
-	picture = "italian_in_hills"
+	picture = "italians_in_hills"
 	
 	is_triggered_only = yes 
 	
@@ -1983,7 +1983,7 @@ country_event = {
 	id = 1242058
 	title = "ITT58.T" #Loss of territories in South Italy if both Naples and Palermo have been lost
 	desc = "ITT58.D" 
-	picture = "italian_in_hills"
+	picture = "italians_in_hills"
 	
 	trigger = { 
 	tag = ARA 

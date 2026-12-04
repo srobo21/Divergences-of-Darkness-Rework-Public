@@ -805,8 +805,8 @@ country_event = {
 
 country_event = {
 	id = 443046
-	title = "DODFF5.T"
-	desc = "DODFFF5.D"
+	title = "DODFFP5.T"
+	desc = "DODFFP5.D"
 	picture = "failed_revolution"
 
 	trigger = {	
@@ -5462,7 +5462,7 @@ country_event = {
 ### To hold this you need control over Hawaii and Alaska - Japan is automatically given this at the start ###
 
 country_event = {
-	id = 443096
+	id = 443200
 	title = "DODFFP55.T"
 	desc = "DODFFP55.D"
 	picture = "navalhegemon"

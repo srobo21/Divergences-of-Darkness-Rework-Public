@@ -5588,7 +5588,7 @@ sioux_nation = {
 		}
 		any_pop = {
 			limit = {
-				culture = dakota 
+				culture = sioux 
 			}
 			militancy = 10
 		}

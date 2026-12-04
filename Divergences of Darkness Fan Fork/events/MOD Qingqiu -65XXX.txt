@@ -94,6 +94,7 @@ country_event = {
 	title = "DNG4.T"
 	desc = "DNG4.D" 
 	
+	is_triggered_only = yes
 	fire_only_once = yes 
 	
 	option = { 
@@ -137,6 +138,7 @@ country_event = {
 	title = "DNG6.T"
 	desc = "DNG6.D" 
 	
+	is_triggered_only = yes
 	fire_only_once = yes 
 	
 	option = { 
@@ -11028,7 +11030,7 @@ country_event = {
 		      exists = yes
 		      OR = {
 			    primary_culture = korean 
-				is_cultural_group = chinese
+				is_culture_group = chinese
 		      }
 		   }			
            add_country_modifier = { name = FDOC_TONE_ACTIVE_NEGATIVE duration = -1 }
@@ -11098,7 +11100,7 @@ country_event = {
 		      exists = yes
 		      OR = {
 			    primary_culture = korean 
-				is_cultural_group = chinese
+				is_culture_group = chinese
 		      }
 		   }	
            add_country_modifier = { name = FDOC_TTWO_ACTIVE_NEGATIVE duration = -1 }
@@ -11171,7 +11173,7 @@ country_event = {
 		      exists = yes
 		      OR = {
 			    primary_culture = korean 
-				is_cultural_group = chinese
+				is_culture_group = chinese
 		      }
 		   }	
            add_country_modifier = { name = FDOC_TTHREE_ACTIVE_NEGATIVE duration = -1 }
@@ -11244,7 +11246,7 @@ country_event = {
 		      exists = yes
 		      OR = {
 			    primary_culture = korean 
-				is_cultural_group = chinese
+				is_culture_group = chinese
 		      }
 		   }	
            add_country_modifier = { name = FDOC_TFOUR_ACTIVE_NEGATIVE duration = -1 }
@@ -11316,7 +11318,7 @@ country_event = {
 		      exists = yes
 		      OR = {
 			    primary_culture = korean 
-				is_cultural_group = chinese
+				is_culture_group = chinese
 		      }
 		   }	
            add_country_modifier = { name = FDOC_TBEST_ACTIVE_NEGATIVE duration = -1 }

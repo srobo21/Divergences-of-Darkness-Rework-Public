@@ -37,7 +37,7 @@ pensions = low_pensions
 recruitment_reform = normal_recruitment
 police_reform = no_police
 
-ruling_party = NWZ_conservative
+ruling_party = AAA_conservative_1
 upper_house = {
 	fascist = 0
 	liberal = 30

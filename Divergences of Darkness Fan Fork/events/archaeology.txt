@@ -1069,7 +1069,7 @@ country_event = {
 		owns = 2302
 		mass_politics = 1
 		has_global_flag = maya_ruins
-		NOT = { has_global_flag = machupicchu has_global_flag = machupicchu2 }
+		NOT = { has_global_flag = machupicchu has_global_flag = machupicchu_2 }
 	}
 	
 	mean_time_to_happen = {

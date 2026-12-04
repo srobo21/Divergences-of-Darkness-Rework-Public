@@ -5376,7 +5376,7 @@ country_event = {
 	id = 280065
 	title = "GEP66.T"
 	desc = "GEP66.D"
-	picture = "adminstration"
+	picture = "administration"
 	
     trigger = {
 	    tag = SGF
@@ -6093,7 +6093,7 @@ country_event = {
 	id = 280070
 	title = "GEP71.T"
 	desc = "GEP71.D"
-	picture = "fascisthq"
+	picture = "fascist_hq"
 	
     trigger = {
 	    tag = SGF

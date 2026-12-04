@@ -2396,7 +2396,7 @@ country_event = {
 	id = 150121
 	title = "HREBOH26.T"
 	desc = "HREBOH26.D"
-	picture = "adminstration"
+	picture = "administration"
 
     trigger = {
         tag = BOH
@@ -2440,7 +2440,7 @@ country_event = {
 	id = 150122
 	title = "HREBOH27.T"
 	desc = "HREBOH27.D"
-	picture = "adminstration"
+	picture = "administration"
 
     is_triggered_only = yes
 
