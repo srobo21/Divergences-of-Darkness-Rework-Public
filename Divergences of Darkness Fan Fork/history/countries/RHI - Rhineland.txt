@@ -38,7 +38,7 @@ pensions = no_pensions
 recruitment_reform = normal_recruitment
 police_reform = no_police
 
-ruling_party = GEN_GER_conservative_2
+ruling_party = GEN_GER_conservative_1
 upper_house = {
 	fascist = 0
 	liberal = 35

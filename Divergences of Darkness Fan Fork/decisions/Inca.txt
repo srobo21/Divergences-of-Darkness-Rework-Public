@@ -2495,7 +2495,7 @@ political_decisions = {
 	picture = Araucania
 		potential = { 
 			tag = SCA 
-			has_country_flag = mapuche_war 
+			has_global_flag = mapuche_war 
 			war_with = INC 
 		}
 		

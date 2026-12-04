@@ -4253,12 +4253,6 @@ NAN_INC_warfare = {
 	icon = 7
 }
 
-agriculture_disorganised_NAN = { 
-	population_growth = -0.001
-	farm_RGO_eff = -0.20
-	icon = 4
-}
-
 NAN_draft = {
 	war_exhaustion = -1
 	mobilisation_size = 0.3
@@ -5762,26 +5756,6 @@ kongsi_republic = {
 }
 
 #SGF 
-Wittelsbach_nostalgy = { 
-	
-    pop_militancy_modifier = 0.02
-    pop_consciousness_modifier = 0.05
-	icon = 8
-}
-
-Austrian_resentment = { 
-	pop_militancy_modifier = 0.02
-    pop_consciousness_modifier = 0.05
-	icon = 8
-}
-
-unstable_federation_SGF = { 
-	influence_modifier = -0.8 
-	administrative_efficiency_modifier = -0.1 
-	diplomatic_points_modifier = -0.5 
-	prestige = -0.05
-	icon = 7
-}
 #HLR 
 
 #country modifiers 

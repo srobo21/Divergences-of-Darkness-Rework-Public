@@ -702,7 +702,7 @@ political_decisions = {
 		   AUV = { vassal_of = DUA }
 		   OR = {
 		      has_global_flag = french_int
-			  has_global_flag = french_integration
+			  has_country_flag = french_integration
 		   }
 		}
 		
@@ -726,7 +726,7 @@ political_decisions = {
 		   AUV = { vassal_of = DUA }
 		   OR = {
 		      has_global_flag = english_int
-			  has_global_flag = english_integration
+			  has_country_flag = english_integration
 			  has_country_flag = Anglois_accepted
 		   }
 		   NOT = { has_country_flag = english_betrayal }

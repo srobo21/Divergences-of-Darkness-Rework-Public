@@ -351,6 +351,28 @@ country_event = {
 	}
 }
 
+# German pan-nationalists in FROM support us as the leader of the union
+country_event = {
+	id = 11104
+	title = "EVTNAME11104"
+	desc = "EVTDESC11104"
+	picture = "unite"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "EVTOPTA11104"
+		diplomatic_influence = {
+			who = FROM
+			value = 200
+		}
+		relation = {
+			who = FROM
+			value = 100
+		}
+	}
+}
+
 country_event = {
 	id = 11105
 	title = "EVTNAME11105"

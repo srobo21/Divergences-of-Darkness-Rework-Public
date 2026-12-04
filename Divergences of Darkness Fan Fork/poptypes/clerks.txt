@@ -10783,7 +10783,7 @@ national_police = {
         OR = {
             country = { civilized = no }
             NOT = { militancy = 1 }
-			NOT = { country = { has_country_flag = revolution_n_counter_researched } }
+			NOT = { country = { has_global_flag = revolution_n_counter_researched } }
 			NOT = { is_next_reform = national_police }
         }
     }

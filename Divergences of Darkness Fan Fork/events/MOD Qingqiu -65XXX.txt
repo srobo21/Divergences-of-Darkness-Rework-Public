@@ -7063,7 +7063,7 @@ country_event = {
 	id = 65165
 	title = "DNG165.T" #Floods in Yingzhou : weirdly enough the coast doesn't have a lot of rivers to flood and settlement are more spare so it's bad but not like the Valley 
 	desc = "DNG165.D" 
-	picture = "DNG_flood_2" 
+	picture = "flood_dng_2" 
 	
 	is_triggered_only = yes 
 	
@@ -7185,7 +7185,7 @@ country_event = {
 	id = 65169
 	title = "DNG169.T" #Arizona FLOODED 
 	desc = "DNG169.D" 
-	picture = "DNG_flood_3" 
+	picture = "flood_dng_3" 
 	
 	is_triggered_only = yes 
 	

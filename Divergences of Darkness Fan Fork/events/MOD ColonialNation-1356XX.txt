@@ -48,7 +48,7 @@ country_event = {
 			}
 		any_owned = {
 			limit = {
-				region = NA_16 #Athesia
+				region = NA_199 #Athesia
 			}
 			secede_province = FROM
 		}
@@ -133,7 +133,7 @@ country_event = {
 			}
 		any_owned = {
 			limit = {
-				region = NA_16 #Athesia
+				region = NA_199 #Athesia
 			}
 			secede_province = FROM
 		}

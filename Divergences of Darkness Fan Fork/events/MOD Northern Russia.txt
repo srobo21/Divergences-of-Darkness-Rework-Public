@@ -2377,7 +2377,7 @@ country_event = {
 	months = 1
 		modifier = {
 			factor = 0.1
-			has_country_flag = POMOR_TRIGGER_TWO
+			has_country_flag = POMOR_TIER_TWO
 		}
 		modifier = {
 			factor = 0.01

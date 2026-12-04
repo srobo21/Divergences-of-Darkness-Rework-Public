@@ -5435,8 +5435,8 @@ country_event = {
 	option = { 
 	    name = "CAESCA17.A"
 		clr_country_flag = revolt_from_SCA_NGF	
-		SCA = { diplomatic_influence = { who = THIS value = -400 } relation = { who = THIS value = -400 } release_vassal = NGF country_event = 1520560  }
-		BOH = { country_event = { id = 152059 days = 2 } diplomatic_influence = { who = THIS value = 400 } relation = { who = THIS value = 400 } create_alliance = BOH }
+		SCA = { diplomatic_influence = { who = THIS value = -400 } relation = { who = THIS value = -400 } release_vassal = NGF  }
+		BOH = { country_event = { id = 152059 days = 2 } diplomatic_influence = { who = THIS value = 400 } relation = { who = THIS value = 400 } create_alliance = THIS }
 		# Non-Saxon NGF leaves NGF
 		random_owned = {
 		   limit = { 
@@ -10132,7 +10132,7 @@ country_event = {
 			   modifier = {
 			      factor = 0.3
 				  AND = {
-				     has_global_flag = NOBILITY_IS_GONE
+				     has_global_flag = NOBILITY_ARE_GONE
 					 PLC = { is_greater_power = yes }
 			      }
 			   }

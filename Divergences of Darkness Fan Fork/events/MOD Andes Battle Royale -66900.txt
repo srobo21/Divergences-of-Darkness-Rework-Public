@@ -12054,7 +12054,7 @@ country_event = {
 	
 	trigger = { 
 		tag = SPA 
-		has_country_flag = north_expedition_INC_SPA 
+		has_global_flag = north_expedition_INC_SPA 
 		NOT = { has_country_flag = custom_treaty_loser }
 		war = no 
 	}

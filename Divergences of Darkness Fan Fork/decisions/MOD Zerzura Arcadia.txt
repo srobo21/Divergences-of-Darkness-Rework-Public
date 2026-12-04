@@ -284,7 +284,7 @@ political_decisions = {
 			tag = SKR
 			government = parliamentary_republic
 		    has_country_flag = legit_neutrality_SKR
-			NOT = { has_global_flag = SKR_isolated }
+			NOT = { has_country_flag = SKR_isolated }
 		}
 		allow = {
 			war = no 

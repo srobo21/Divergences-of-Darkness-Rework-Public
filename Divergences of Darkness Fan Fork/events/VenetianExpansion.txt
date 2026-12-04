@@ -333,7 +333,7 @@ country_event = { # Venetian event for annexing Constantinopel from Greece
 	
 	trigger = { 
 		tag = GRE
-		has_global_flag = claim_greater_greece
+		VEN = { has_country_flag = claim_greater_greece }
 		GRE = { 
 			is_vassal = yes 
 			in_sphere = VEN

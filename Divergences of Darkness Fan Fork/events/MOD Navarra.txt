@@ -320,7 +320,7 @@ country_event = { #Basque Proclamation of Independence : Aragon's reaction
 		factor = 0.1
 		DUA = { 
 				war_with = ENL 
-				has_country_flag = glorious_revolution
+				has_global_flag = glorious_revolution
 				}
 		}
 		modifier = { 
@@ -355,7 +355,7 @@ country_event = { #Basque Proclamation of Independence : Aragon's reaction
 		factor = 9
 		DUA = { 
 				war_with = ENL 
-				has_country_flag = glorious_revolution
+				has_global_flag = glorious_revolution
 				}
 		}
 		modifier = { 

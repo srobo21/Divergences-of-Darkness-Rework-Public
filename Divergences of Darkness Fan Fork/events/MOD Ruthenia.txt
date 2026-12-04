@@ -1944,7 +1944,7 @@ country_event = {
 	any_country = {
 	   limit = {
 	      tag = CSK
-		  has_country_flag = panrussian_CSK
+		  has_global_flag = panrussian_CSK
 	   }
 	   set_country_flag = CSK_prick 
 	}	   
@@ -1972,7 +1972,7 @@ country_event = {
 
 	trigger = { 
 	   tag = CSK
-	   has_country_flag = panrussian_CSK
+	   has_global_flag = panrussian_CSK
 	   has_country_flag = CSK_prick 
 	   RUT = { war_with = MOS }
 	   NOT = { vassal_of = RUT }   
@@ -2020,7 +2020,7 @@ country_event = {
 	option = {
 	name = "RUT34.B"
 	clr_country_flag = CSK_prick 
-	clr_country_flag = panrussian_CSK
+	clr_global_flag = panrussian_CSK
 	prestige = -1
 	ai_chance = { 
 	   factor = 0

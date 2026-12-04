@@ -7096,33 +7096,6 @@ acquire_any_state = {
 	
 	on_add = {
 	}
-	
-	on_po_accepted = {
-		random_owned = {
-			limit = {
-				owner = {
-					civilized = no
-					is_culture_group = east_asian
-					OR = {
-						owns = 1481
-						owns = 1496
-						owns = 1498
-						owns = 1538
-						owns = 1566
-						owns = 1569
-						owns = 1606
-						owns = 2632
-					}
-				}
-				THIS = {
-					civilized = yes
-					NOT = { is_culture_group = east_asian }
-					any_owned_province = { port = yes }
-				}
-			}
-			owner = { country_event = 1316089 }
-		}
-	}
 }
 
 conquest_any = {

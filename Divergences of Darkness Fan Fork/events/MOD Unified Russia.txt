@@ -30,7 +30,7 @@ country_event = {
 	id = 812806
 	title = "MUS07.T"
 	desc = "MUS07.D"
-	picture = "diet_of_finland"
+	picture = "finland_diet"
 	
 	trigger = { 
 	tag = RUS 

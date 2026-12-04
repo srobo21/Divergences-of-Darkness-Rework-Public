@@ -4730,65 +4730,6 @@ country_event = {
 	}
 }
 	
-## Italian Triggered German Revolution ###
-
-#### THIS CAN NEVER TRIGGER CURRENTLY ####
-
-country_event = {
-	id = 123111 # The Congress of Roma
-	title = "GER1.T"
-	desc = "GER1.D"
-	picture = "german_radicals"
-	
-	trigger = { 
-	tag = ITA 
-	has_global_flag = revolution_germany 
-	NOT = { has_country_flag = roma_congress } 
-	}
-	
-	mean_time_to_happen = { months = 3 }
-	
-	option = { 
-	name = "123111.A"
-	set_country_flag = roma_congress
-	relation = { who = BRG value = -150 }
-	relation = { who = BOH value = -150 }
-	#BAV = { country_event = { id = 123116 days = 60 } }
-	random_country = {
-			limit = { 
-				tag = THIS
-				exists = DUA
-				NOT = { 428 = { owned_by = DUA } }
-			}
-	country_event = 123112
-		}
-	}
-}
-
-country_event = {
-	id = 123112 # A Pact with DUA ?
-	title = "GER2.T"
-	desc = "GER2.D"
-	
-	is_triggered_only = yes 
-	
-	option = { 
-	name = "123112.A"
-	DUA = { country_event = 123113 }
-	ai_chance = {
-		factor = 50
-	}
-	}
-	
-	option = { 
-	name = "123112.B"
-	prestige = 5 
-	ai_chance = {
-		factor = 50
-		}
-	}
-}
-
 ### Cleanup ####
 
 country_event = {

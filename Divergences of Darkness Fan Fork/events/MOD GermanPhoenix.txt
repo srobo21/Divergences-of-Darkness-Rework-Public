@@ -2924,7 +2924,7 @@ country_event = {
 		       tag = CAE
 			   exists = yes
 	        }
-		    set_country_flag = CAE_phoenix_radcom
+		    set_country_flag = CAE_phoenix_radsoc
 	      }
 		  add_country_modifier = { name = comm_phoenix_four duration = -1 }
 	      any_pop = {
