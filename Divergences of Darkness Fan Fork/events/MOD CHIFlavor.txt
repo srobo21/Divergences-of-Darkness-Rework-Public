@@ -494,7 +494,7 @@ country_event = {
 country_event = {
     id = 1640140
     title = "CHIN140.T"
-    desc = "CHIN10.D"
+    desc = "CHIN140.D"
     picture = "Opium"
     fire_only_once = yes
 	

@@ -1324,7 +1324,7 @@ country_event = {
 
 	id = 775464 #ATL helped in independence : Victoire meeting -AMA
 	title = "ATL36.T"
-	desc = "ATL35.D"
+	desc = "ATL36.D"
 	picture = ""
 	
 	is_triggered_only = yes 
@@ -3886,7 +3886,7 @@ country_event = {
 country_event = { 
 	id = 7755148
 	title = "ATL108.T" 
-	desc = "ATL107.D" 
+	desc = "ATL108.D" 
 	
 	is_triggered_only = yes 
 	

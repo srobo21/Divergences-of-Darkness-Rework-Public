@@ -749,6 +749,7 @@ country_event = {
 	desc = "DZG20.D"
 	picture = "Western_education"
 	
+	fire_only_once = yes
 	trigger = { 
 	tag = CHG
 	civilized = no 

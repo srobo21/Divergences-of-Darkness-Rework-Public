@@ -2284,6 +2284,7 @@ country_event = {
 	picture = "volksraad"
 	
 	trigger = {
+		NOT = { has_country_flag = BoerNHC }
 	OR = {
 	   tag = ORA
 	   AND = {

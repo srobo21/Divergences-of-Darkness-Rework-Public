@@ -3461,7 +3461,7 @@ country_event = {
  
 	id = 65104 #THE CALIFORNIAN WAR : Spanish victory
 	title = "DNG104.T"
-	desc = "DNG92.D" 
+	desc = "DNG104.D" 
 	
 	is_triggered_only = yes 
 	

@@ -313,6 +313,7 @@ ARE_abolish_Dependencies = {
 all_under_tupac = {
 picture = Incas
 	potential = {
+		NOT = { has_country_flag = ARE_under_tupac_done }
 		tag = ARE
 		has_country_flag = ARE_NoLARP
 	}
@@ -325,6 +326,7 @@ picture = Incas
 	}
 	
 	effect = {
+		set_country_flag = ARE_under_tupac_done
 		nationalvalue = nv_equality
 		social_reform = low_schools
 		political_reform = federalism
@@ -367,6 +369,7 @@ jesuit_Guarani = {
 jesuit_Chaco = {
 picture = native_assimilation_act
 	potential = {
+		NOT = { has_country_flag = ARE_jesuit_chaco_done }
 		tag = ARE
 		has_country_flag = ARE_Tupac
 		has_country_flag = ARE_NoLARP
@@ -382,6 +385,7 @@ picture = native_assimilation_act
 	}
 	
 	effect = {
+		set_country_flag = ARE_jesuit_chaco_done
 		money = -60000
 		add_accepted_culture = xuri
 		2362 = { infrastructure = 1 }
@@ -396,6 +400,7 @@ picture = native_assimilation_act
 granadan_monopolies = {
 picture = abolish_slavery_romania
 	potential = {
+		NOT = { has_country_flag = ARE_granadan_monopolies_done }
 		tag = ARE
 		has_country_flag = ARE_Tupac
 		has_country_flag = ARE_NoLARP
@@ -411,6 +416,7 @@ picture = abolish_slavery_romania
 	}
 	
 	effect = {
+		set_country_flag = ARE_granadan_monopolies_done
 		add_accepted_culture = guajiro
 		add_accepted_culture = chibcha
 		3372 = { trade_goods = coal }
@@ -474,6 +480,7 @@ new_imperial_capital = {
 	potential = {
 		tag = ARE
 		has_country_flag = ARE_LARP
+		owns = 2302
 		NOT = { capital = 2302 }
 	}
 	
@@ -483,6 +490,7 @@ new_imperial_capital = {
 	}
 	
 	effect = {
+		capital = 2302
 		2302 = { change_province_name = "Toledo de Indias" }
 		prestige = 10
 		2302 = { add_province_modifier = { name = "colonial_recruitment" duration = 1600 } }

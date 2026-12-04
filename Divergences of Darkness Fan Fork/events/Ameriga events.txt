@@ -407,6 +407,7 @@ country_event = {
 	desc = "kingstatueevent1desc"
 	
 	trigger = {
+		NOT = { has_country_flag = kings_statue_vandalized }
 	tag = LOT
 	has_country_flag = kings_statue
 	2463 = { controlled_by = REB }

@@ -4194,7 +4194,7 @@ country_event = {
 country_event = {
 	id = 67001
 	title = "AND101.T" #Granada was involved and took Quito
-	desc = "AND100.D" 
+	desc = "AND101.D" 
 	picture = "treaty"
 
 	is_triggered_only = yes

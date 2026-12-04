@@ -210,6 +210,7 @@ political_decisions = {
 		picture = restore_macedonia
 	
 		potential = {
+			NOT = { has_country_flag = VEN_macedonia_dealt_with }
 			tag = VEN
 			has_country_flag = claim_greater_greece
 			MAC = { exists = yes }
@@ -223,6 +224,7 @@ political_decisions = {
 		}
 		
 		effect = {
+			set_country_flag = VEN_macedonia_dealt_with
 			add_casus_belli = {
 				target = MAC
 				type = make_puppet
@@ -281,6 +283,7 @@ political_decisions = {
 		picture = lighthouse_of_alexandria
 	
 		potential = {
+			NOT = { has_country_flag = VEN_legation_alexandria_done }
 			tag = VEN
 			EGY = { exists = yes }
 			EGY = { civilized = no }
@@ -293,6 +296,7 @@ political_decisions = {
 		}
 		
 		effect = {
+			set_country_flag = VEN_legation_alexandria_done
 			1751 = {
 				add_province_modifier = {
 					name = legation_quarter
