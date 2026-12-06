@@ -1,5 +1,6 @@
 owner = DUA
 controller = DUA
+colonial = 2
 
 
 trade_goods = fish

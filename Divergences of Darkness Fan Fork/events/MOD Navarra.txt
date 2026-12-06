@@ -1141,7 +1141,7 @@ country_event = { #Spain infuriated at DUA
 	
 	option = { 
 	name = "987418.A"
-	clr_global_flag = spain_NAV
+	clr_global_flag = spain_nav
 	set_global_flag = SPA_DUA_parents
 	prestige_factor = -0.10
 	relation = { who = NAV value = -100 }

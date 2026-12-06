@@ -1119,7 +1119,7 @@ country_event = {
 	trigger = { 
 	tag = CRE
 	has_country_flag = waiting_end_rebellion
-	GRE = { has_country_flag = Greece_victorious }
+	GRE = { has_country_flag = greece_victorious }
 	}
 	
 	mean_time_to_happen = { 
@@ -1189,7 +1189,7 @@ country_event = {
 	trigger = { 
 	tag = CYP
 	has_country_flag = waiting_end_rebellion
-	GRE = { has_country_flag = Greece_victorious }
+	GRE = { has_country_flag = greece_victorious }
 	}
 	
 	mean_time_to_happen = { 
@@ -1454,7 +1454,7 @@ country_event = {
 	political_reform = free_press
 	remove_accepted_culture = bulgarian
 	remove_accepted_culture = turkish
-	set_country_flag = Zimisces_plot 
+	set_country_flag = zimisces_plot 
 	capital = 834
 	}
 }
@@ -1670,7 +1670,7 @@ country_event = {
 	political_reform = yes_meeting
 	political_reform = free_press
 	prestige = 5 
-	set_country_flag = Zimisces_plot 
+	set_country_flag = zimisces_plot 
 	}
 }
 

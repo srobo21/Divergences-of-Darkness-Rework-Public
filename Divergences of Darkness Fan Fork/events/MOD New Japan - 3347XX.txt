@@ -3049,7 +3049,7 @@ country_event = {
 		remove_country_modifier = kaikoku_reversed
 		remove_country_modifier = imperial_guilds_strong
 		remove_country_modifier = emperor_cult
-		set_country_flag = loyalist_jap
+		set_country_flag = loyalist_JAP
 		JAP = { leave_alliance = THIS relation = { who = THIS value = -150 } diplomatic_influence = { who = THIS value = -150 } release_vassal = THIS }	
 		SAT = { create_vassal = THIS }
 	    government = hms_government

@@ -177,7 +177,7 @@ country_event = {
 	
 	trigger = { 
 		tag = HLR 
-		has_country_flag = HRE_COMPROMISE
+		has_country_flag = HRE_compromise
 		NOT = { has_country_flag = political_clubs } 
 		is_ideology_enabled = anarcho_liberal
 	}
@@ -215,7 +215,7 @@ country_event = {
 	
 	trigger = { 
 		tag = HLR 
-		has_country_flag = HRE_COMPROMISE
+		has_country_flag = HRE_compromise
 		has_country_flag = political_clubs
 		NOT = { has_country_flag = ended_local_hollowing } 
 		NOT = { has_country_flag = Republicanism_1 } 
@@ -255,7 +255,7 @@ country_event = {
 	
 	trigger = { 
 		tag = HLR 
-		has_country_flag = HRE_COMPROMISE
+		has_country_flag = HRE_compromise
 		NOT = { has_country_flag = ended_local_hollowing } 
 		has_country_flag = Republicanism_1
 		NOT = { has_country_flag = Republicanism_2 } 
@@ -294,7 +294,7 @@ country_event = {
 	
 	trigger = { 
 		tag = HLR 
-		has_country_flag = HRE_COMPROMISE
+		has_country_flag = HRE_compromise
 		OR = { 
 			has_country_flag = New_Reichsarmee_HRE
 			has_country_flag = Cultural_Reform_HRE
@@ -333,7 +333,7 @@ country_event = {
 	
 	trigger = { 
 	    tag = HLR 
-	    has_country_flag = HRE_COMPROMISE
+	    has_country_flag = HRE_compromise
 	    check_variable = { which = IMPERIAL_REPUBLICANS value = 15 }
 	    NOT = { has_country_flag = road_to_Imperial_Republic } 
 	}

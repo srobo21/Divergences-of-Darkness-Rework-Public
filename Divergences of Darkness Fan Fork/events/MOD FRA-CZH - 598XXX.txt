@@ -339,7 +339,7 @@ country_event = {
 	   OR = {
 	      has_country_flag = dual_republic_start
 	      has_country_flag = reconquest_DUA
-	      has_country_flag = anglois_accepted
+	      has_country_flag = Anglois_accepted
 	      has_global_flag = french_int
 	      has_global_flag = english_int
 	       }
@@ -377,7 +377,7 @@ country_event = {
 			}
 			owner = {
 				clr_country_flag = dual_integration
-				set_country_flag = anglois_accepted
+				set_country_flag = Anglois_accepted
 			}
 		}	
 		random_owned = {
@@ -420,7 +420,7 @@ country_event = {
 	NOT = { has_country_flag = dual_republic_start }
 	
 	OR = { 
-	has_country_flag = anglois_accepted
+	has_country_flag = Anglois_accepted
 	has_global_flag = french_int
 	has_global_flag = english_int
 	     }
@@ -782,7 +782,7 @@ country_event = {
 
 	trigger = { 
 	tag = DUA
-	has_country_flag = anglois_accepted
+	has_country_flag = Anglois_accepted
 	has_country_flag = DUA_referendums
 	has_country_flag = provencal_betrayal
 	}
@@ -820,7 +820,7 @@ country_event = {
 
 	trigger = { 
 	tag = DUA
-	has_country_flag = anglois_accepted
+	has_country_flag = Anglois_accepted
 	has_country_flag = DUA_referendums
 	has_country_flag = english_betrayal
 	}
@@ -858,7 +858,7 @@ country_event = {
 
 	trigger = { 
 	tag = DUA
-	has_country_flag = anglois_accepted
+	has_country_flag = Anglois_accepted
 	has_country_flag = DUA_referendums
 	NOT = { has_country_flag = provencal_betrayal }
 	NOT = { has_country_flag = english_betrayal }

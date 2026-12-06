@@ -6193,7 +6193,7 @@ country_event = {
 			nationalvalue = nv_prosperity
 			country_event = 65148
 		}
-		set_global_flag = anarchy_DNG
+		set_global_flag = ANARCHY_DNG
 		war = { 
 			target = BUE
 			attacker_goal = {

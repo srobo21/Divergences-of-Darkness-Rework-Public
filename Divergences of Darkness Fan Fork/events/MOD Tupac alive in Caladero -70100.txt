@@ -3424,7 +3424,7 @@ country_event = {
 	option = {
 	name = "AREM44.A"
 	    clr_country_flag = Govt_End
-		set_country_flag = ARE_NoLarp
+		set_country_flag = ARE_NoLARP
 		plurality = 5
 		prestige = 5
 	}

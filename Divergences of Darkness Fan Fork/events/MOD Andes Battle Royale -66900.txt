@@ -8081,7 +8081,7 @@ country_event = {
 	
 	trigger = { 
 		tag = INC 
-		has_country_flag = Cabral
+		has_country_flag = cabral
 		NOT = { has_country_flag = amachaq } 
 		year = 1855 
 		NOT = { year = 1860 } 

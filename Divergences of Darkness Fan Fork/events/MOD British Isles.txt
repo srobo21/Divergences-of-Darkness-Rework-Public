@@ -1076,7 +1076,7 @@ country_event = {
 		}
 		owner = {
 			clr_country_flag = dual_integration
-			set_country_flag = anglois_accepted
+			set_country_flag = Anglois_accepted
 		}
 	}	
 	random_owned = {
@@ -1775,7 +1775,7 @@ country_event = {
 	   clr_country_flag = AEN_CORRECT_PATH
 	   prestige = 10
 	   remove_accepted_culture = english
-	   clr_country_flag = anglois_accepted
+	   clr_country_flag = Anglois_accepted
 	   clr_global_flag = english_int
 	   set_global_flag = french_int
 	   any_pop = {

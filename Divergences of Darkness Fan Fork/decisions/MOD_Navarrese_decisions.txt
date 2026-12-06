@@ -7,9 +7,9 @@ political_decisions = {
 			   tag = SPA
 			   tag = SPC
 			}
-			has_global_flag = spain_NAV
+			has_global_flag = spain_nav
 			NOT = { has_global_flag = dual_monarchy_NAV }
-			NOT = { has_global_flag = aragon_NAV }
+			NOT = { has_global_flag = aragon_nav }
 			NOT = { has_global_flag = SPA_DUA_parents }
 			NOT = { has_country_flag = NAV_overlord }
 			NAV = { 
@@ -32,7 +32,7 @@ political_decisions = {
 		}
 		
 		effect = {
-		    clr_global_flag = spain_NAV
+		    clr_global_flag = spain_nav
 			clr_global_flag = aragon_nav
 			clr_global_flag = SPA_DUA_parents
 			clr_global_flag = dual_monarchy_NAV
@@ -50,8 +50,8 @@ political_decisions = {
 		potential = {
 			tag = DUA
 			has_global_flag = dual_monarchy_NAV
-			NOT = { has_global_flag = spain_NAV }
-			NOT = { has_global_flag = aragon_NAV }
+			NOT = { has_global_flag = spain_nav }
+			NOT = { has_global_flag = aragon_nav }
 			NOT = { has_global_flag = SPA_DUA_parents }
 			NOT = { has_country_flag = NAV_overlord }
 			NAV = { 
@@ -74,7 +74,7 @@ political_decisions = {
 		}
 		
 		effect = {
-		    clr_global_flag = spain_NAV
+		    clr_global_flag = spain_nav
 			clr_global_flag = aragon_nav
 			clr_global_flag = SPA_DUA_parents
 			clr_global_flag = dual_monarchy_NAV
@@ -118,7 +118,7 @@ political_decisions = {
 		    prestige = 20
 		    3254 = { add_core = THIS }
 		    493 = { add_core = THIS }
-		    clr_global_flag = spain_NAV
+		    clr_global_flag = spain_nav
 			clr_global_flag = aragon_nav
 			clr_global_flag = SPA_DUA_parents
 			clr_global_flag = dual_monarchy_NAV
@@ -137,7 +137,7 @@ political_decisions = {
 			   tag = ARI
 			}
 			OR = {
-			   has_global_flag = spain_NAV
+			   has_global_flag = spain_nav
 			   has_global_flag = dual_monarchy_NAV
 			}
 			NOT = { has_global_flag = aragon_nav }
@@ -160,7 +160,7 @@ political_decisions = {
 		    prestige = 20
 		    3254 = { add_core = THIS }
 		    493 = { add_core = THIS }
-		    clr_global_flag = spain_NAV
+		    clr_global_flag = spain_nav
 			clr_global_flag = aragon_nav
 			clr_global_flag = SPA_DUA_parents
 			clr_global_flag = dual_monarchy_NAV

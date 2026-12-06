@@ -3516,7 +3516,7 @@ country_event = {
 		   limit = {
 		      owner = { NOT = { has_country_flag = VIN_security_committee } }
 		   }
-		   owner = { set_country_flag = moderate_VIN_liberal }
+		   owner = { set_country_flag = moderate_vin_liberal }
 		}
 		random_owned = {
 		   limit = {

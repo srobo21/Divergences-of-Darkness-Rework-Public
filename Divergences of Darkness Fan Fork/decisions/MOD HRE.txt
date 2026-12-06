@@ -26,7 +26,7 @@ political_decisions = {
 		tag = HLR
 		has_global_flag = HOLLOWING_END
 		NOT = { has_country_flag = ended_local_hollowing }
-		has_country_flag = HRE_COMPROMISE 
+		has_country_flag = HRE_compromise 
 		}
 		
 		allow = { 
@@ -75,7 +75,7 @@ political_decisions = {
 	Develop_The_North_HRE = { 
 		potential = { 
 		   tag = HLR
-		   has_country_flag = HRE_COMPROMISE 
+		   has_country_flag = HRE_compromise 
 		   any_owned_province = { has_province_modifier = Wasted_North }
 		}
 		
@@ -101,7 +101,7 @@ political_decisions = {
 	Resolve_Clergy_Problem_HRE = { 
 		potential = { 
 		   tag = HLR
-		   has_country_flag = HRE_COMPROMISE 
+		   has_country_flag = HRE_compromise 
 		   any_owned_province = { has_province_modifier = Strong_Clergy }
 		}
 		
@@ -129,7 +129,7 @@ political_decisions = {
 	Resolve_Strong_Princes_HRE = { 
 		potential = { 
 		   tag = HLR
-		   has_country_flag = HRE_COMPROMISE 
+		   has_country_flag = HRE_compromise 
 		   any_owned_province = { has_province_modifier = Strong_Princes }
 		}
 		
@@ -157,7 +157,7 @@ political_decisions = {
 	Resolve_Old_Liberties_HRE = { 
 		potential = { 
 		tag = HLR
-		has_country_flag = HRE_COMPROMISE 
+		has_country_flag = HRE_compromise 
 		any_owned_province = { has_province_modifier = Old_Liberties }
 		}
 		
@@ -186,7 +186,7 @@ political_decisions = {
 	Resolve_Woes_of_Industry_HRE = { 
 		potential = { 
 		tag = HLR
-		has_country_flag = HRE_COMPROMISE 
+		has_country_flag = HRE_compromise 
 		any_owned_province = { has_province_modifier = Woes_of_Industry }
 		}
 		
@@ -221,7 +221,7 @@ political_decisions = {
 	
 		potential = { 
 			tag = HLR 
-			has_country_flag = HRE_COMPROMISE 
+			has_country_flag = HRE_compromise 
 			NOT = { has_country_flag = HRE_unified } 
 		}
 		
@@ -246,7 +246,7 @@ political_decisions = {
 		
 		potential = { 
 		tag = HLR 
-		has_country_flag = HRE_COMPROMISE 
+		has_country_flag = HRE_compromise 
 		has_country_modifier = Reichsarmee_HRE
 		NOT = { has_country_flag = New_Reichsarmee_HRE }
 		}
@@ -280,7 +280,7 @@ political_decisions = {
 		
 		potential = { 
 		tag = HLR 
-		has_country_flag = HRE_COMPROMISE 
+		has_country_flag = HRE_compromise 
 		has_country_modifier = Not_Roman_nor_German_HRE
 		NOT = { has_country_flag = Cultural_Reform_HRE }
 		}
@@ -310,7 +310,7 @@ political_decisions = {
 		
 		potential = { 
 		tag = HLR 
-		has_country_flag = HRE_COMPROMISE 
+		has_country_flag = HRE_compromise 
 		has_country_modifier = disorganized_eco_HRE
 		NOT = { has_country_flag = First_Eco_reform_HRE }
 		}
@@ -344,7 +344,7 @@ political_decisions = {
 		
 		potential = { 
 		tag = HLR 
-		has_country_flag = HRE_COMPROMISE
+		has_country_flag = HRE_compromise
 		has_country_modifier = disorganized_eco_HRE_2
 		has_country_flag = First_Eco_reform_HRE
 		NOT = { has_country_flag = Second_Eco_Reform_HRE }
