@@ -1057,16 +1057,7 @@ country_event = {
 	trigger = { exists = yes
 		NOT = { has_global_flag = lake_victoria_discovered }
 		NOT = { has_country_flag = NoGoToNile }
-		OR = {
-			has_country_flag = YesGoToNileAgain
-			has_country_flag = YesGoToNile
-			has_country_flag = YesGoToNileThird
-			owns = 2044
-			owns = 2019
-			owns = 2023
-			owns = 2018
-		}
-		is_greater_power = yes # Nation is a great power
+		has_country_flag = has_discovered_the_nile # DoDFF: only the Nile discoverer names the lake
 		OR = {
 			is_culture_group = british
 			primary_culture = beornian
@@ -1092,7 +1083,7 @@ country_event = {
 	}
 
 	mean_time_to_happen =  {
-		months = 300
+		months = 2 # DoDFF: was 300, fires soon after the Nile discovery
 
 		modifier = {
 			factor = 0.6
@@ -1273,16 +1264,7 @@ country_event = {
 	trigger = { exists = yes
 		NOT = { has_global_flag = lake_victoria_discovered }
 		NOT = { has_country_flag = NoGoToNile }
-		OR = {
-			has_country_flag = YesGoToNileAgain
-			has_country_flag = YesGoToNile
-			has_country_flag = YesGoToNileThird
-				owns = 2044
-				owns = 2019
-				owns = 2023
-				owns = 2018
-		}
-		is_greater_power = yes # Nation is a great power
+		has_country_flag = has_discovered_the_nile # DoDFF: only the Nile discoverer names the lake
 		NOT = {
 			OR = {
 				is_culture_group = british
@@ -1310,7 +1292,7 @@ country_event = {
 	}
 
 	mean_time_to_happen =  {
-		months = 500
+		months = 2 # DoDFF: was 500, fires soon after the Nile discovery
 
 		modifier = {
 			factor = 0.9
