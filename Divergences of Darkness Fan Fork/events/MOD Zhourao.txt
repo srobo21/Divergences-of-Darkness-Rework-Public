@@ -642,7 +642,7 @@ country_event = {
 	
 	trigger = { 
 		tag = YLO 
-		war = yes 
+		war = no 
 		NOT = { 
 			check_variable = { 
 				which = REFORM_YALUO 
@@ -1270,7 +1270,7 @@ country_event = {
 		NOT = { war = yes } 
 		check_variable = {
 				which = REFORM_YALUO 
-				value = 8
+				value = 7
 				}
 		NOT = { 
 			check_variable = { 

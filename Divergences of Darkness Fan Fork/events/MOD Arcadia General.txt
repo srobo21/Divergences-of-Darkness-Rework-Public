@@ -1699,7 +1699,7 @@ country_event = {
 	
 	trigger = { 
 	   tag = SKR
-	   has_country_flag = SKR_jesuits
+	   has_country_flag = SKR_JESUITS
 	   has_country_flag = PLA_intervened
 	   NOT = { PLA = { has_country_flag = SKR_GET_TROLLED } }
 	}
@@ -1763,7 +1763,7 @@ country_event = {
 	
 	trigger = { 
 	   tag = SKR
-	   has_country_flag = SKR_jesuits
+	   has_country_flag = SKR_JESUITS
 	   has_country_flag = PLA_intervened
 	   PLA = { has_country_flag = SKR_GET_TROLLED }
 	}
