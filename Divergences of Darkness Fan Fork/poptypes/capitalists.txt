@@ -43,7 +43,8 @@ everyday_needs = {
 	luxury_clothes = 5
 	luxury_furniture = 5
 	radio = 5
-	fuel = 20
+	coal = 10
+	fuel = 10	# DoDFF: was fuel = 20 (vanilla: coal = 20); fuel was chronically short
     paper = 20
 	telephones = 5
 	automobiles = 1
