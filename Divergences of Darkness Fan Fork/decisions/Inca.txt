@@ -2059,6 +2059,7 @@ political_decisions = {
 		}
 		
 		effect = { 
+		set_country_flag = rebuked_ARE # DoDFF: potential checks this, but it was never set
 		any_owned = { remove_core = ARE } 
 		}
 	}
@@ -2391,6 +2392,7 @@ political_decisions = {
 		}
 		
 		effect = { 
+			set_country_flag = supported_QOL # DoDFF: potential checks this, but it was never set, so the decision repeated
 			QOL = { country_event = 67027 }
 		}
 	}

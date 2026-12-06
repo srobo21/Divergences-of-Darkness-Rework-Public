@@ -2318,7 +2318,7 @@ country_event = {
 	is_triggered_only = yes 
 	
 	option = { 
-	name = "AND49.B" #OF COURSE THEY JOIN 
+	name = "AND49.A" #OF COURSE THEY JOIN # DoDFF: both options were AND49.B 
 	FROM = { country_event = 66949 } 
 	ai_chance = { 
 	factor = 100 
@@ -7752,6 +7752,7 @@ country_event = {
 
 country_event = { 
 	id = 67107
+	fire_only_once = yes # DoDFF: trigger stays true after the wars start, so it refired every ~5 days
 	title = "AND206.T" #free for all war -no need for lengthy loc as AI only
 	desc = "AND206.D"
 	picture = "inca_cavalry_cannon" 
@@ -9747,6 +9748,7 @@ country_event = {
 	
 	option = { 
 		name = "AND256.A"
+		clr_country_flag = custom_treaty_loser # DoDFF: 67193 clears it; without this the INC victory event could refire during the truce
 		change_tag = ATL 
 		any_owned = { 
 			limit = { 
@@ -9898,6 +9900,7 @@ country_event = {
 	
 	option = { 
 		name = "AND256.A"
+		clr_country_flag = custom_treaty_loser # DoDFF: 67193 clears it; without this the INC victory event could refire during the truce
 		change_tag = ATL 
 		any_owned = { 
 			limit = { 

@@ -2899,7 +2899,7 @@ country_event = { #Death of the Lord-Protector of Beornia
 country_event = {
 	id = 88690 #Chiri under the Theocrat Mercians
 	title = "AREM31.T"
-	desc = "AREM32.D"
+	desc = "AREM31.D" # DoDFF: was AREM32.D (the Hispano-Andean Petition text)
 	picture = "beornian exodus"
 	
 	is_triggered_only = yes

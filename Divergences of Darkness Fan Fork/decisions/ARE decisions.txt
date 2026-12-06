@@ -72,7 +72,7 @@ political_decisions = {
 	picture = gtfo
 		potential = {
 			tag = ARE
-			has_country_flag = AreViceroyQOL
+			has_country_flag = QolDealings # DoDFF: was AreViceroyQOL, which nothing sets
 			war_with = BRG
 			NOT = { has_country_flag = treaty_BRG_QOL_ARE } 
 		}
@@ -201,12 +201,13 @@ political_decisions = {
 					owns = 2325 
 					}
 				}
-				ARE = { country_event = 88682 }
+				ARE = { country_event = 88690 } # DoDFF: was 88682 (the Liberal Mercian event); 88690 is the Theocrat one
 			}	
 			any_country = {
 				limit = {
 					AND = {
-					has_country_flag = rejected_NMC 
+					has_country_flag = rejected_new_mercia # DoDFF: was rejected_NMC, which nothing sets
+
 					owns = 2325 
 					}
 				}
@@ -276,6 +277,8 @@ political_decisions = {
 		
 	effect = {
 	    set_country_flag = ARE_warNAN_ACTIVE
+		set_country_flag = NMC_War # DoDFF: events 88698/88699 and ARE_Finish_NAN check this, but nothing set it
+		NAN = { set_country_flag = NMC_War }
 		prestige = 15
 		badboy = 5
 		add_country_modifier = { name = small_country_draft duration = 365 }
